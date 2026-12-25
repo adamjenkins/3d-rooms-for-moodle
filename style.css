@@ -74,3 +74,4 @@ footer{border-top:1px solid var(--line);color:var(--soft);padding:1.2rem 1.25rem
 .choices{grid-template-columns:repeat(2,minmax(0,1fr))}.filters .more{display:block}.filters:not(.open) .choices{display:none}.about{grid-template-columns:minmax(0,1fr)}.thumbs{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .tags a{position:relative;z-index:1}.changing{font-weight:600;color:var(--ink)}#extra-rooms{scroll-margin:5rem}
 .film{position:relative;display:block;max-width:56rem}.film svg{position:absolute;left:50%;top:23%;width:clamp(3rem,8vw,5.5rem);translate:-50% -50%}.film circle{fill:#10191bd9;stroke:#fff;stroke-width:3}.film path{fill:#fff}.film:hover circle{fill:#0f5f69}
+iframe.film{width:100%;aspect-ratio:16/9;border:0;border-radius:8px;background:#000}
