@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VR room · 3D rooms for Moodle</title>
+<meta name="description" content="VR room: students explore a 3D room, do tasks in it and answer questions.">
+<link rel="canonical" href="https://vrroom.wisecat.net/vr-room.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="VR room">
+<meta property="og:description" content="VR room: students explore a 3D room, do tasks in it and answer questions.">
+<meta property="og:url" content="https://vrroom.wisecat.net/vr-room.html">
+<meta property="og:image" content="https://vrroom.wisecat.net/pictures/head.webp">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header><nav aria-label="Pages"><ul><li><a href="index.html">Start</a></li><li><a href="rooms.html">Rooms</a></li><li><a href="collections.html">Collections</a></li><li><a href="first-room.html">Your first room</a></li><li><a href="makers-guide.html">Room maker&#x27;s guide</a></li><li><a href="plugins.html" aria-current="true">Plugins</a></li></ul></nav></header>
+<main id="main" class="text">
+<h1>VR room</h1>
+<p class="facts">Release 0.2.10 beta · Moodle 5.3</p>
+<figure><img src="pictures/room-restaurant.webp" alt="A restaurant in 3D. A waiter asks what the visitor would like, and two answers can be chosen." width="1200" height="750" loading="lazy"></figure>
+<h2>What students do</h2>
+<ul>
+<li>They walk through a 3D room in the browser, on a computer or a phone. Buttons for a VR headset appear when the site uses HTTPS.</li>
+<li>They open stations with models, pictures and texts, and answer questions from the question bank.</li>
+<li>They talk with people in the room by choosing answers, follow a guided tour, use exhibits and pick things up.</li>
+<li>Those who cannot or do not want to use 3D open the list view. It shows the same stations, texts and questions as an ordinary page, and works with a keyboard and a screen reader.</li>
+</ul>
+<h2>Four ways to begin</h2>
+<dl>
+<dt>Gallery walk</dt><dd>Stations with a title, a text, a model or a picture, and a question.</dd>
+<dt>Escape chain</dt><dd>Puzzles one after the other, with keys, question locks, hints and a time limit if you want one.</dd>
+<dt>Virtual tour</dt><dd>360° photos that lead from one to the next.</dd>
+<dt>Empty room</dt><dd>A room that you furnish in the room editor.</dd>
+</dl>
+<h2>Making it your own</h2>
+<figure><img src="pictures/room-editor.webp" alt="The room editor with a hotel lobby in the middle, the list of rooms on the left and the surroundings on the right." width="1200" height="578" loading="lazy"></figure>
+<ul>
+<li>The room editor moves and adds things: text boards, pictures, models, doors, people, stations and tasks.</li>
+<li>The story editor holds conversations, announcements, rules, weather and scenes. A checker finds places where a story cannot go on.</li>
+<li>The room composer builds a room from walls, stairs, roofs and furniture.</li>
+<li>Whole rooms and exhibits can be uploaded and downloaded as one file.</li>
+</ul>
+<figure><img src="pictures/room-machine.webp" alt="A machine for fractions in a gallery: one quarter plus two quarters makes three quarters." width="1200" height="750" loading="lazy"></figure>
+<h2>Marks and completion</h2>
+<ul>
+<li>You choose how many attempts students have, and whether the highest, the average or the last one counts.</li>
+<li>Questions allow one try, or more tries that each cost a part of the points.</li>
+<li>The server works out the grade from what the student did. Completion can ask for all required objectives.</li>
+<li>Reports show each student's attempts and tasks.</li>
+</ul>
+<h2>Meeting in a room</h2>
+<ul>
+<li>With live mode on, two to six people meet in a room, see each other as avatars and talk. No other server is needed.</li>
+<li>Everybody keeps an attempt and a grade of their own. Some things can be shared: tasks for a group, roles, and loads that are too heavy for one.</li>
+<li>Voice needs HTTPS. The browsers connect directly to each other, so the people in a room can see each other's IP addresses.</li>
+<li>Between different networks an administrator may have to add a STUN or TURN server.</li>
+</ul>
+<h2>Not yet tried</h2>
+<ul>
+<li>Real voice between people, live rooms across different networks, and avatars on VR headsets.</li>
+<li>VR room does not run in the Moodle app.</li>
+</ul>
+<h2>Code</h2>
+<ul>
+<li><a href="https://github.com/adamjenkins/moodle-mod_vrroom">moodle-mod_vrroom on GitHub</a>, GNU GPL v3 or later</li>
+</ul>
+</main>
+<footer>© 2026 Adam Jenkins · <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a></footer>
+</body>
+</html>

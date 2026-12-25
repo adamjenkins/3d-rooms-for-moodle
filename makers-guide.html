@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Room maker&#x27;s guide · 3D rooms for Moodle</title>
+<meta name="description" content="How to make a room of your own.">
+<link rel="canonical" href="https://vrroom.wisecat.net/makers-guide.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Room maker&#x27;s guide">
+<meta property="og:description" content="How to make a room of your own.">
+<meta property="og:url" content="https://vrroom.wisecat.net/makers-guide.html">
+<meta property="og:image" content="https://vrroom.wisecat.net/pictures/head.webp">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header><nav aria-label="Pages"><ul><li><a href="index.html">Start</a></li><li><a href="rooms.html">Rooms</a></li><li><a href="collections.html">Collections</a></li><li><a href="first-room.html">Your first room</a></li><li><a href="makers-guide.html" aria-current="page">Room maker&#x27;s guide</a></li><li><a href="plugins.html">Plugins</a></li></ul></nav></header>
+<main id="main" class="text">
+<h1>Room maker's guide</h1>
+<h2>Two ways to make a room</h2>
+<dl>
+<dt>In the browser</dt><dd>The room composer in VR room builds a room from walls, stairs, roofs and furniture. You need nothing else.</dd>
+<dt>In a 3D program</dt><dd>You model a room or an exhibit, for example in Blender, and pack it into one file. The rest of this page is about that way.</dd>
+</dl>
+<h2>What a package is</h2>
+<ul>
+<li>One file that ends in <code>.vrpack</code>. It is an ordinary zip file with another ending.</li>
+<li>It holds a room to walk round, or an exhibit that stands in a room.</li>
+<li>It holds models, pictures and texts, never code.</li>
+<li>VR room sets no limit to subjects, size or detail. How large an upload may be is a setting of your Moodle site.</li>
+</ul>
+<h2>What you need</h2>
+<ul>
+<li>A 3D program that writes glTF binary files (<code>.glb</code>). Blender is free and does.</li>
+<li>A text editor.</li>
+<li>A program that makes zip files. Every computer has one.</li>
+</ul>
+<h2>Your first exhibit</h2>
+<ol>
+<li>Get the test pump: <a href="https://github.com/adamjenkins/moodle-mod_vrroom/tree/main/tests/fixtures"><code>test-pump-0.3.0.vrpack</code></a>.</li>
+<li>Unzip it into a new folder.</li>
+<li>In <code>package.json</code> change <code>id</code> to a name of your own, such as <code>my-pump</code>, and <code>version</code> to <code>1.0.0</code>.</li>
+<li>In <code>lang/en.json</code> change the title and the summary.</li>
+<li>Select what is in the folder, not the folder itself, and make a zip. Give it the ending <code>.vrpack</code>.</li>
+<li>Upload it. If something is wrong, Moodle lists what to mend.</li>
+<li>Now put your own model in its place, and change <code>model</code>, <code>size</code> and <code>parts</code> to match.</li>
+</ol>
+<h2>What is in the folder</h2>
+<dl>
+<dt><code>package.json</code></dt><dd>What the package is and how it works. Always needed.</dd>
+<dt><code>lang/en.json</code></dt><dd>Every text that students see. Other languages go beside it, such as <code>lang/ja.json</code>. One language is enough.</dd>
+<dt><code>room.glb</code> or <code>models/</code></dt><dd>The room, or the models of an exhibit.</dd>
+<dt><code>walk.glb</code></dt><dd>For a room: the floor on which people can walk.</dd>
+<dt><code>preview.jpg</code></dt><dd>The picture by which teachers choose it. Optional.</dd>
+<dt><code>FACTS.md</code></dt><dd>What it shows, how exact it is and what is simplified. Optional.</dd>
+<dt><code>LICENSE</code></dt><dd>The licence text, when you state a licence.</dd>
+</dl>
+<h2>Models that work</h2>
+<ul>
+<li>Measure in metres.</li>
+<li>Keep the textures inside the <code>.glb</code> file, as PNG, JPEG or WebP.</li>
+<li>Export without compression. In Blender leave <em>Compression</em> unticked.</li>
+<li>Give the parts that students point at clear names, such as <code>Piston</code>.</li>
+<li>Put the origin of an exhibit in the middle of its base, on the floor, with its front towards +Z.</li>
+</ul>
+<h2>What an exhibit can do</h2>
+<ul>
+<li>Show a card for each part.</li>
+<li>Play its movement, slowly or fast, and stop at named moments.</li>
+<li>Be cut open, seen through or taken apart.</li>
+<li>Show gauges and graphs.</li>
+<li>Let students go inside.</li>
+<li>Run a simulation that is installed on the site.</li>
+</ul>
+<h2>What a room can hold</h2>
+<ul>
+<li>A place where visitors arrive, and places along the walls for stations and pictures.</li>
+<li>Seats, stairs and several floors.</li>
+<li>Lecterns, screens and stages.</li>
+<li>Places for role-play.</li>
+</ul>
+<h2>Quick to load on phones and headsets</h2>
+<ul>
+<li>Keep a room small. The rooms that come with VR room are 2 to 11 MB.</li>
+<li>Stay under 1,500,000 triangles, 600 draw calls and textures of 4096 pixels a side. This is advice, not a limit.</li>
+</ul>
+<h2>Licence and credits</h2>
+<ul>
+<li>The licence is your choice. You can also state none for now.</li>
+<li>If you use somebody else's model, texture or picture, its licence must allow it. Name them in <code>credits</code>.</li>
+</ul>
+<h2>Upload it</h2>
+<ul>
+<li>A room: in the settings of the activity, choose <em>Upload a room file (.vrpack)</em> in the list where you choose the room.</li>
+<li>An exhibit: in the room editor choose <em>Add</em>, then <em>Exhibit</em>, then <em>Upload an exhibit file (.vrpack)</em>.</li>
+<li>For the whole site: an administrator adds it to the <em>Room library</em> in VR room's settings.</li>
+<li>For a new version, raise the version number and upload it again. Activities keep the copy that they already use.</li>
+</ul>
+<h2>Every detail</h2>
+<ul>
+<li><a href="https://github.com/adamjenkins/moodle-mod_vrroom/blob/main/docs/makers-guide.md">The full maker's guide on GitHub</a>, with all keys, worked examples and a checker for your own computer</li>
+</ul>
+</main>
+<footer>© 2026 Adam Jenkins · <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a></footer>
+</body>
+</html>

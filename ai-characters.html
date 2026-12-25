@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Characters · 3D rooms for Moodle</title>
+<meta name="description" content="AI Characters: people in a room talk freely with students and lead them to goals that you set.">
+<link rel="canonical" href="https://vrroom.wisecat.net/ai-characters.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AI Characters">
+<meta property="og:description" content="AI Characters: people in a room talk freely with students and lead them to goals that you set.">
+<meta property="og:url" content="https://vrroom.wisecat.net/ai-characters.html">
+<meta property="og:image" content="https://vrroom.wisecat.net/pictures/head.webp">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header><nav aria-label="Pages"><ul><li><a href="index.html">Start</a></li><li><a href="rooms.html">Rooms</a></li><li><a href="collections.html">Collections</a></li><li><a href="first-room.html">Your first room</a></li><li><a href="makers-guide.html">Room maker&#x27;s guide</a></li><li><a href="plugins.html" aria-current="true">Plugins</a></li></ul></nav></header>
+<main id="main" class="text">
+<h1>AI Characters</h1>
+<figure><img src="pictures/ai-talk.webp" alt="A bicycle mechanic asks what happens to the brakes. The student can type an answer, take a hint or speak." width="1200" height="750" loading="lazy"></figure>
+<h2>What students do</h2>
+<ul>
+<li>They walk up to a person in a <a href="vr-room.html">VR room</a> and talk freely, by typing or, when speech is set up, out loud.</li>
+<li>The person answers in the role and leads the talk from one goal to the next.</li>
+<li>They can ask for a hint, for simpler words or to hear something again. That never costs marks.</li>
+</ul>
+<h2>What you write</h2>
+<figure><img src="pictures/ai-goals.webp" alt="The goals of a talk in the room editor, each with the lines that the character says to lead the student there." width="1200" height="1010" loading="lazy"></figure>
+<ul>
+<li>Who the person is and how they behave.</li>
+<li>Up to eight goals: what the student does in the talk, one thing each.</li>
+<li>Up to three lines for each goal that bring the student there.</li>
+<li>What the person is sure of, such as a price.</li>
+<li>A scripted conversation. It takes over when the AI cannot answer or is switched off.</li>
+</ul>
+<h2>What you see</h2>
+<figure><img src="pictures/ai-report.webp" alt="A table that shows for each goal how many students met it." width="1200" height="641" loading="lazy"></figure>
+<ul>
+<li>Every conversation, with a transcript.</li>
+<li>For each goal, how many students met it.</li>
+<li>Goals that the talk went on without. They are never ticked.</li>
+</ul>
+<h2>Practice, not testing</h2>
+<ul>
+<li>The AI makes mistakes: now and then it does not tick a right answer at once, or takes a wrong number or name as right. Do not use the goals for marks that matter.</li>
+<li>Where one exact answer matters, use a question of the room. Moodle marks it.</li>
+<li>Now and then a person speaks of a place that the room does not have.</li>
+</ul>
+<h2>What it needs</h2>
+<ul>
+<li>VR room 0.2.9 or later, Moodle 5.3 and an AI provider in Moodle that can generate text. It was tested with the model gemma3:12b on Ollama.</li>
+<li>For better voices and for listening, a speech server. Without one the browser's own speech is used, where it has one. The microphone needs HTTPS.</li>
+</ul>
+<h2>Privacy</h2>
+<ul>
+<li>What a student says goes to the AI provider of your site. Each student accepts the site's AI policy first.</li>
+<li>Recordings go to the speech server, or to the browser's own speech service, and are not stored in Moodle.</li>
+<li>Conversations are kept with the student's attempt, and are exported and deleted with it.</li>
+</ul>
+</main>
+<footer>© 2026 Adam Jenkins · <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a></footer>
+</body>
+</html>

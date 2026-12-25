@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Companion service · 3D rooms for Moodle</title>
+<meta name="description" content="Companion service: up to 50 people meet and talk in one room.">
+<link rel="canonical" href="https://vrroom.wisecat.net/companion.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Companion service">
+<meta property="og:description" content="Companion service: up to 50 people meet and talk in one room.">
+<meta property="og:url" content="https://vrroom.wisecat.net/companion.html">
+<meta property="og:image" content="https://vrroom.wisecat.net/pictures/head.webp">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header><nav aria-label="Pages"><ul><li><a href="index.html">Start</a></li><li><a href="rooms.html">Rooms</a></li><li><a href="collections.html">Collections</a></li><li><a href="first-room.html">Your first room</a></li><li><a href="makers-guide.html">Room maker&#x27;s guide</a></li><li><a href="plugins.html" aria-current="true">Plugins</a></li></ul></nav></header>
+<main id="main" class="text">
+<h1>Companion service</h1>
+<p class="facts">Release 0.2.6 beta · Moodle 5.3</p>
+<figure><img src="pictures/companion-live.webp" alt="The live mode settings of an activity. A green box says that live rooms will work, with up to 30 people in each room." width="1200" height="623" loading="lazy"></figure>
+<h2>What it adds to VR room</h2>
+<ul>
+<li>Up to 50 people in one live room, in place of six.</li>
+<li>Voice through a server of your own, when the site has set one up.</li>
+<li>People in a room no longer see each other's IP addresses.</li>
+<li>Up to eight people on one piece in <a href="makerspace.html">VR Makerspace</a>.</li>
+</ul>
+<h2>What stays the same</h2>
+<ul>
+<li>The rooms, the list view and the controls.</li>
+<li>Everybody has an attempt and a grade of their own.</li>
+<li>The service stores nothing and grades nothing.</li>
+</ul>
+<h2>In your activity</h2>
+<ol>
+<li>Choose <em>Companion service</em> as the run mode.</li>
+<li>Turn on <em>Live mode</em> and choose how many people may meet.</li>
+<li>Read the <em>Live room check</em>. It says whether live rooms will work and, if not, what to do.</li>
+</ol>
+<h2>For the administrator</h2>
+<ul>
+<li>The service runs beside Moodle in containers (Podman or Docker). Voice needs a LiveKit server.</li>
+<li>Both need HTTPS addresses.</li>
+<li>A test page in Moodle checks the settings, the service and the voice server.</li>
+</ul>
+<h2>Code</h2>
+<ul>
+<li><a href="https://github.com/adamjenkins/moodle-vrroomruntime_companion">moodle-vrroomruntime_companion on GitHub</a>, GNU GPL v3 or later</li>
+</ul>
+</main>
+<footer>© 2026 Adam Jenkins · <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a></footer>
+</body>
+</html>
